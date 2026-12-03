@@ -1,0 +1,111 @@
+{
+  "raw_accuracy": 0.9110889110889111,
+  "raw_macro_f1": 0.8641382240793868,
+  "raw_roc_auc_macro": 0.9796217173745224,
+  "raw_roc_auc_per_class": {
+    "0": 1.0,
+    "1": 0.9999807250196254,
+    "2": 0.9682691993597491,
+    "3": 0.950236945118715
+  },
+  "raw_pr_auc_per_class": {
+    "0": 1.0,
+    "1": 0.9995026539186913,
+    "2": 0.8832354079944252,
+    "3": 0.7417894579972402
+  },
+  "raw_log_loss": 0.19072521628288672,
+  "raw_brier": 0.12408406407718728,
+  "raw_ece": 0.01999808876188122,
+  "raw_confusion_matrix": [
+    [
+      2353,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      144,
+      4,
+      0
+    ],
+    [
+      0,
+      1,
+      823,
+      144
+    ],
+    [
+      0,
+      0,
+      207,
+      328
+    ]
+  ],
+  "raw_classes_present_in_y": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "calibrated_accuracy": 0.9093406593406593,
+  "calibrated_macro_f1": 0.8579506108824675,
+  "calibrated_roc_auc_macro": 0.9797689478448511,
+  "calibrated_roc_auc_per_class": {
+    "0": 1.0,
+    "1": 0.9999772204777392,
+    "2": 0.969095203290541,
+    "3": 0.9500033676111244
+  },
+  "calibrated_pr_auc_per_class": {
+    "0": 1.0,
+    "1": 0.99941209675372,
+    "2": 0.8816134689771855,
+    "3": 0.7447513499410003
+  },
+  "calibrated_log_loss": 0.1989220421205202,
+  "calibrated_brier": 0.11985081467886355,
+  "calibrated_ece": 0.005346410543172807,
+  "calibrated_confusion_matrix": [
+    [
+      2353,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      145,
+      3,
+      0
+    ],
+    [
+      0,
+      1,
+      848,
+      119
+    ],
+    [
+      0,
+      0,
+      240,
+      295
+    ]
+  ],
+  "calibrated_classes_present_in_y": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "backend": "xgboost",
+  "n_splits": 5,
+  "calibration_method": "isotonic",
+  "guardrail_audit": {
+    "n_overridden": 4,
+    "n_withheld": 0,
+    "accuracy_before_guardrail": 0.9093406593406593,
+    "accuracy_after_guardrail": 0.9103396603396603
+  }
+}

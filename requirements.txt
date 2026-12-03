@@ -1,0 +1,35 @@
+# AI-Based Genetic Risk Assessment for Sickle Cell Anemia
+# Python >= 3.10
+#
+# Phase 1 (data_generator.py, vcf_parser.py) needs only: numpy, pandas, pytest
+# The rest is used by Phases 2-4 and is listed now so one install covers the project.
+
+# --- Core scientific stack -------------------------------------------------
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+
+# --- Gradient boosting + explainability (Phase 2) ---------------------------
+xgboost>=2.0
+lightgbm>=4.3
+shap>=0.45
+matplotlib>=3.8
+
+# --- Deep learning: 1D-CNN sequence module (Phase 2) ------------------------
+torch>=2.2
+
+# --- Backend API (Phase 3) --------------------------------------------------
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+pydantic>=2.6
+
+# --- Dashboard + reports (Phase 3) ------------------------------------------
+streamlit>=1.32
+reportlab>=4.1
+requests>=2.31
+
+# --- Testing (Phase 1 + Phase 4) --------------------------------------------
+pytest>=8.0
+httpx>=0.27

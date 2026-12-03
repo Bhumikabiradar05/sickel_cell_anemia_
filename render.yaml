@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: sickle-cell-clinical-counselling
+    runtime: docker
+    plan: starter
+    healthCheckPath: /_stcore/health
+    disk:
+      name: clinical-sqlite-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: MPLBACKEND
+        value: Agg
+      - key: SHOW_CLINICAL_ACCESS_GUIDE
+        value: "false"
+      - key: CLINICAL_DB_PATH
+        value: /var/data/clinical_cases.db
+      - key: CLINICAL_ADMIN_PASSWORD
+        sync: false
+      - key: CLINICAL_DOCTOR_PASSWORD
+        sync: false
+      - key: CLINICAL_COUNSELLOR_PASSWORD
+        sync: false
+      - key: CLINICAL_PATIENT_PASSWORD
+        sync: false

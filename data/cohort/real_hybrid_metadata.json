@@ -1,0 +1,136 @@
+{
+  "generator_version": "1.0.0",
+  "source": "real_1000g",
+  "seed": 42,
+  "genome_build": "GRCh38",
+  "disclaimer": "RESEARCH & DECISION-SUPPORT PROTOTYPE ONLY. This software is not a medical device, has not been clinically validated, and was developed using SYNTHETIC data. It must not be used for diagnosis, treatment, or reproductive decisions. Consult a certified genetic counsellor / haematologist.",
+  "total_rows": 4004,
+  "unique_sample_ids": 4004,
+  "genotype_source_counts": {
+    "1000G_real": 2504,
+    "1000G_real_modifiers_resampled": 1500
+  },
+  "genotype_source_by_population": {
+    "1000G_real": {
+      "AFR": 661,
+      "AMR": 347,
+      "EAS": 504,
+      "EUR": 503,
+      "SAS": 489
+    },
+    "1000G_real_modifiers_resampled": {
+      "AFR": 1500,
+      "AMR": 0,
+      "EAS": 0,
+      "EUR": 0,
+      "SAS": 0
+    }
+  },
+  "phenotype_source": "modelled_from_GWAS_effects",
+  "weighted_diplotype_frequencies": {
+    "AA": 0.93659,
+    "AC": 0.005573,
+    "AS": 0.053337,
+    "SC": 0.00187,
+    "SS": 0.00263
+  },
+  "validation": {
+    "n": 4004,
+    "mode": "enriched",
+    "class_counts": {
+      "0": 2353,
+      "1": 148,
+      "2": 968,
+      "3": 535
+    },
+    "diplotype_counts": {
+      "AA": 2353,
+      "SS": 1000,
+      "SC": 503,
+      "AS": 134,
+      "AC": 14
+    },
+    "population_counts": {
+      "AFR": 2161,
+      "EAS": 504,
+      "EUR": 503,
+      "SAS": 489,
+      "AMR": 347
+    },
+    "hwe_pvalues_within_population": {
+      "AFR": {
+        "rs1427407_dosage": 0.2317,
+        "rs766432_dosage": 0.0114,
+        "rs9399137_dosage": 0.7961
+      },
+      "AMR": {
+        "rs1427407_dosage": 1.0,
+        "rs766432_dosage": 0.2267,
+        "rs9399137_dosage": 0.3928
+      },
+      "EAS": {
+        "rs1427407_dosage": 1.0,
+        "rs766432_dosage": 1.0,
+        "rs9399137_dosage": 0.2282
+      },
+      "EUR": {
+        "rs1427407_dosage": 0.6015,
+        "rs766432_dosage": 0.4929,
+        "rs9399137_dosage": 0.8177
+      },
+      "SAS": {
+        "rs1427407_dosage": 0.5201,
+        "rs766432_dosage": 0.546,
+        "rs9399137_dosage": 1.0
+      }
+    },
+    "hwe_min_pvalue": 0.0114,
+    "hwe_note": "With ~15-25 tests, a few p<0.05 are expected by chance; flag p<0.001 as a defect.",
+    "ld_r2_bcl11a_pair_AFR": 0.788,
+    "HbSS_correlations": {
+      "HbF~rs1427407_protective": 0.492,
+      "HbF~rs9399137_protective": 0.164,
+      "HbF~VOC_per_year": -0.308,
+      "HbF~severity_latent": -0.484
+    },
+    "HbSS_class3_fraction": 0.458,
+    "HbSS_HbF_median_by_rs1427407_protective": {
+      "0": 6.34,
+      "1": 9.65,
+      "2": 16.98
+    },
+    "HbSC_class3_fraction": 0.153,
+    "median_labs_by_diplotype": {
+      "AA": {
+        "HbF_pct": 0.49,
+        "Hb_gdl": 14.1,
+        "MCV_fl": 89.2,
+        "retic_pct": 1.11
+      },
+      "AC": {
+        "HbF_pct": 0.47,
+        "Hb_gdl": 13.0,
+        "MCV_fl": 89.45,
+        "retic_pct": 1.35
+      },
+      "AS": {
+        "HbF_pct": 0.71,
+        "Hb_gdl": 13.8,
+        "MCV_fl": 87.35,
+        "retic_pct": 1.19
+      },
+      "SC": {
+        "HbF_pct": 3.11,
+        "Hb_gdl": 11.0,
+        "MCV_fl": 80.0,
+        "retic_pct": 4.08
+      },
+      "SS": {
+        "HbF_pct": 7.63,
+        "Hb_gdl": 8.2,
+        "MCV_fl": 86.3,
+        "retic_pct": 9.59
+      }
+    }
+  }
+}

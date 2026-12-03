@@ -1,0 +1,198 @@
+{
+  "generator_version": "1.0.0",
+  "seed": 42,
+  "mode": "enriched",
+  "genome_build": "GRCh38",
+  "disclaimer": "RESEARCH & DECISION-SUPPORT PROTOTYPE ONLY. This software is not a medical device, has not been clinically validated, and was developed using SYNTHETIC data. It must not be used for diagnosis, treatment, or reproductive decisions. Consult a certified genetic counsellor / haematologist.",
+  "validation": {
+    "n": 4000,
+    "mode": "enriched",
+    "class_counts": {
+      "0": 1221,
+      "1": 1155,
+      "2": 1092,
+      "3": 532
+    },
+    "diplotype_counts": {
+      "AA": 1221,
+      "AS": 994,
+      "SS": 976,
+      "SC": 487,
+      "CC": 161,
+      "AC": 161
+    },
+    "population_counts": {
+      "AFR": 3316,
+      "AMR": 242,
+      "SAS": 200,
+      "EUR": 129,
+      "EAS": 113
+    },
+    "hwe_pvalues_within_population": {
+      "AFR": {
+        "rs1427407_dosage": 0.1919,
+        "rs766432_dosage": 0.6552,
+        "rs9399137_dosage": 0.5329
+      },
+      "AMR": {
+        "rs1427407_dosage": 0.7084,
+        "rs766432_dosage": 0.8529,
+        "rs9399137_dosage": 0.4675
+      },
+      "EAS": {
+        "rs1427407_dosage": 1.0,
+        "rs766432_dosage": 0.7915,
+        "rs9399137_dosage": 0.8179
+      },
+      "EUR": {
+        "rs1427407_dosage": 0.7027,
+        "rs766432_dosage": 0.7236,
+        "rs9399137_dosage": 1.0
+      },
+      "SAS": {
+        "rs1427407_dosage": 0.7457,
+        "rs766432_dosage": 1.0,
+        "rs9399137_dosage": 0.7002
+      }
+    },
+    "hwe_min_pvalue": 0.1919,
+    "hwe_note": "With ~15-25 tests, a few p<0.05 are expected by chance; flag p<0.001 as a defect.",
+    "ld_r2_bcl11a_pair_AFR": 0.794,
+    "HbSS_correlations": {
+      "HbF~rs1427407_protective": 0.519,
+      "HbF~rs9399137_protective": 0.149,
+      "HbF~VOC_per_year": -0.319,
+      "HbF~severity_latent": -0.551
+    },
+    "HbSS_class3_fraction": 0.454,
+    "HbSS_HbF_median_by_rs1427407_protective": {
+      "0": 6.24,
+      "1": 9.68,
+      "2": 14.09
+    },
+    "HbSC_class3_fraction": 0.183,
+    "median_labs_by_diplotype": {
+      "AA": {
+        "HbF_pct": 0.49,
+        "Hb_gdl": 14.1,
+        "MCV_fl": 88.6,
+        "retic_pct": 1.09
+      },
+      "AC": {
+        "HbF_pct": 0.61,
+        "Hb_gdl": 13.5,
+        "MCV_fl": 84.8,
+        "retic_pct": 1.33
+      },
+      "AS": {
+        "HbF_pct": 0.75,
+        "Hb_gdl": 13.8,
+        "MCV_fl": 87.1,
+        "retic_pct": 1.23
+      },
+      "CC": {
+        "HbF_pct": 1.33,
+        "Hb_gdl": 11.8,
+        "MCV_fl": 72.6,
+        "retic_pct": 3.47
+      },
+      "SC": {
+        "HbF_pct": 2.94,
+        "Hb_gdl": 10.8,
+        "MCV_fl": 79.8,
+        "retic_pct": 4.15
+      },
+      "SS": {
+        "HbF_pct": 7.63,
+        "Hb_gdl": 8.1,
+        "MCV_fl": 86.0,
+        "retic_pct": 9.27
+      }
+    }
+  },
+  "populations": [
+    {
+      "name": "AFR",
+      "description": "1000G African (N=661 unrelated)",
+      "weight": 0.5,
+      "p_s": 0.0998,
+      "p_c": 0.0129,
+      "p_rs1427407": 0.2375,
+      "p_rs766432": 0.2693,
+      "p_rs9399137": 0.0416,
+      "bcl11a_ld_r": 0.89,
+      "haplotype_probs": {
+        "Benin": 0.55,
+        "Senegal": 0.12,
+        "Cameroon": 0.08,
+        "Bantu": 0.15,
+        "Atypical": 0.1
+      }
+    },
+    {
+      "name": "AMR",
+      "description": "1000G Admixed American (N=347 unrelated)",
+      "weight": 0.15,
+      "p_s": 0.0072,
+      "p_c": 0.0,
+      "p_rs1427407": 0.2262,
+      "p_rs766432": 0.232,
+      "p_rs9399137": 0.1484,
+      "bcl11a_ld_r": 0.89,
+      "haplotype_probs": {
+        "Benin": 0.5,
+        "Bantu": 0.25,
+        "Senegal": 0.12,
+        "Atypical": 0.13
+      }
+    },
+    {
+      "name": "SAS",
+      "description": "1000G South Asian (N=489 unrelated)",
+      "weight": 0.15,
+      "p_s": 0.0,
+      "p_c": 0.0,
+      "p_rs1427407": 0.1196,
+      "p_rs766432": 0.1299,
+      "p_rs9399137": 0.1053,
+      "bcl11a_ld_r": 0.89,
+      "haplotype_probs": {
+        "Arab-Indian": 0.75,
+        "Benin": 0.05,
+        "Atypical": 0.2
+      }
+    },
+    {
+      "name": "EUR",
+      "description": "1000G European (N=503 unrelated)",
+      "weight": 0.1,
+      "p_s": 0.0,
+      "p_c": 0.0,
+      "p_rs1427407": 0.1511,
+      "p_rs766432": 0.1541,
+      "p_rs9399137": 0.2624,
+      "bcl11a_ld_r": 0.89,
+      "haplotype_probs": {
+        "Benin": 0.6,
+        "Arab-Indian": 0.2,
+        "Atypical": 0.2
+      }
+    },
+    {
+      "name": "EAS",
+      "description": "1000G East Asian (N=504 unrelated)",
+      "weight": 0.1,
+      "p_s": 0.0,
+      "p_c": 0.0,
+      "p_rs1427407": 0.256,
+      "p_rs766432": 0.2599,
+      "p_rs9399137": 0.244,
+      "bcl11a_ld_r": 0.89,
+      "haplotype_probs": {
+        "Benin": 0.5,
+        "Arab-Indian": 0.25,
+        "Atypical": 0.25
+      }
+    }
+  ]
+}

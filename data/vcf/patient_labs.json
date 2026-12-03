@@ -1,0 +1,72 @@
+{
+  "_disclaimer": "RESEARCH & DECISION-SUPPORT PROTOTYPE ONLY. This software is not a medical device, has not been clinically validated, and was developed using SYNTHETIC data. It must not be used for diagnosis, treatment, or reproductive decisions. Consult a certified genetic counsellor / haematologist.",
+  "profiles": {
+    "normal_HbAA": {
+      "sample_id": "PT_NORMAL_AA",
+      "description": "Normal HbAA, no HbF-raising alleles",
+      "expected_diplotype": "AA",
+      "labs": {
+        "HbF_pct": 0.4,
+        "Hb_gdl": 14.1,
+        "MCV_fl": 89.0,
+        "retic_pct": 1.0
+      }
+    },
+    "carrier_HbAS": {
+      "sample_id": "PT_CARRIER_AS",
+      "description": "Sickle cell trait (HbAS)",
+      "expected_diplotype": "AS",
+      "labs": {
+        "HbF_pct": 0.8,
+        "Hb_gdl": 13.4,
+        "MCV_fl": 86.0,
+        "retic_pct": 1.2
+      }
+    },
+    "severe_HbSS_low_hbf": {
+      "sample_id": "PT_SEVERE_SS",
+      "description": "HbSS, no protective modifier alleles, low HbF",
+      "expected_diplotype": "SS",
+      "labs": {
+        "HbF_pct": 3.2,
+        "Hb_gdl": 7.2,
+        "MCV_fl": 83.0,
+        "retic_pct": 14.0
+      }
+    },
+    "compensated_HbSS_protective": {
+      "sample_id": "PT_COMP_SS",
+      "description": "HbSS with protective BCL11A/HBS1L-MYB alleles",
+      "expected_diplotype": "SS",
+      "labs": {
+        "HbF_pct": 21.0,
+        "Hb_gdl": 9.6,
+        "MCV_fl": 96.0,
+        "retic_pct": 5.0
+      }
+    },
+    "compound_HbSC": {
+      "sample_id": "PT_COMPOUND_SC",
+      "description": "Compound heterozygote HbSC",
+      "expected_diplotype": "SC",
+      "labs": {
+        "HbF_pct": 2.1,
+        "Hb_gdl": 10.9,
+        "MCV_fl": 79.0,
+        "retic_pct": 4.4
+      }
+    },
+    "parent_mother_HbAS": {
+      "sample_id": "PARENT_MOTHER",
+      "description": "Carrier mother (HbAS), BCL11A heterozygote",
+      "expected_diplotype": "AS",
+      "labs": null
+    },
+    "parent_father_HbAS": {
+      "sample_id": "PARENT_FATHER",
+      "description": "Carrier father (HbAS), HBS1L-MYB heterozygote",
+      "expected_diplotype": "AS",
+      "labs": null
+    }
+  }
+}

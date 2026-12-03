@@ -1,0 +1,22 @@
+##fileformat=VCFv4.2
+##fileDate=20261130
+##source=sickle_cell_risk.data_generator v1.0.0 (SYNTHETIC DATA - NOT A REAL PATIENT)
+##reference=GRCh38
+##contig=<ID=chr2,length=242193529,assembly=GRCh38>
+##contig=<ID=chr6,length=170805979,assembly=GRCh38>
+##contig=<ID=chr11,length=135086622,assembly=GRCh38>
+##FILTER=<ID=PASS,Description="All filters passed">
+##FILTER=<ID=LowQual,Description="Low quality call">
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Total read depth">
+##INFO=<ID=GENE,Number=1,Type=String,Description="Gene symbol">
+##INFO=<ID=HGVSC,Number=1,Type=String,Description="HGVS coding change (HBB only)">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=AD,Number=R,Type=Integer,Description="Allelic depths (ref,alt)">
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description="Read depth">
+##FORMAT=<ID=GQ,Number=1,Type=Integer,Description="Genotype quality">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	PARENT_MOTHER
+chr2	60490908	rs1427407	T	G	1128	PASS	DP=35;GENE=BCL11A	GT:AD:DP:GQ	0/1:19,16:35:94
+chr2	60492835	rs766432	C	A	1140	PASS	DP=42;GENE=BCL11A	GT:AD:DP:GQ	0/1:19,23:42:95
+chr6	135097880	rs9399137	T	C	1188	PASS	DP=51;GENE=HBS1L-MYB	GT:AD:DP:GQ	0/0:51,0:51:99
+chr11	5227002	rs334	T	A	876	PASS	DP=35;GENE=HBB;HGVSC=c.20A_to_T	GT:AD:DP:GQ	0/1:16,19:35:73
+chr11	5227003	rs33930165	C	T	1188	PASS	DP=34;GENE=HBB;HGVSC=c.19G_to_A	GT:AD:DP:GQ	0/0:34,0:34:99

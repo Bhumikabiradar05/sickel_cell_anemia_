@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.env.*
+.streamlit/secrets.toml
+data/raw/
+data/cohort/
+data/backups/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+reports/*.png
+sickle_cell_risk_backup_*/

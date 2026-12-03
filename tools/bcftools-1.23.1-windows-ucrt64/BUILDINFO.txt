@@ -1,0 +1,77 @@
+BCFtools Windows Bundle
+=======================
+
+BCFtools: 1.23.1
+HTSlib: 1.23.1
+Source environment: MSYS2 UCRT64
+Created: 2026-05-29
+
+Copied runtime files:
+- bcftools.exe
+- hts-3.dll
+- libbrotlicommon.dll
+- libbrotlidec.dll
+- libbz2-1.dll
+- libcrypto-3-x64.dll
+- libcurl-4.dll
+- libdeflate.dll
+- libiconv-2.dll
+- libidn2-0.dll
+- libintl-8.dll
+- liblzma-5.dll
+- libnghttp2-14.dll
+- libnghttp3-9.dll
+- libngtcp2_crypto_ossl-0.dll
+- libngtcp2-16.dll
+- libpsl-5.dll
+- libssh2-1.dll
+- libssl-3-x64.dll
+- libsystre-0.dll
+- libtre-5.dll
+- libunistring-5.dll
+- libwinpthread-1.dll
+- libzstd.dll
+- zlib1.dll
+
+Copied plugins:
+- plugins\ad-bias.dll
+- plugins\add-variantkey.dll
+- plugins\af-dist.dll
+- plugins\allele-length.dll
+- plugins\check-ploidy.dll
+- plugins\check-sparsity.dll
+- plugins\color-chrs.dll
+- plugins\contrast.dll
+- plugins\counts.dll
+- plugins\dosage.dll
+- plugins\fill-AN-AC.dll
+- plugins\fill-from-fasta.dll
+- plugins\fill-tags.dll
+- plugins\fixploidy.dll
+- plugins\fixref.dll
+- plugins\frameshifts.dll
+- plugins\GTisec.dll
+- plugins\GTsubset.dll
+- plugins\guess-ploidy.dll
+- plugins\gvcfz.dll
+- plugins\impute-info.dll
+- plugins\indel-stats.dll
+- plugins\isecGT.dll
+- plugins\mendelian2.dll
+- plugins\missing2ref.dll
+- plugins\parental-origin.dll
+- plugins\prune.dll
+- plugins\remove-overlaps.dll
+- plugins\scatter.dll
+- plugins\setGT.dll
+- plugins\smpl-stats.dll
+- plugins\split-vep.dll
+- plugins\split.dll
+- plugins\tag2tag.dll
+- plugins\trio-dnm2.dll
+- plugins\trio-stats.dll
+- plugins\trio-switch-rate.dll
+- plugins\variant-distance.dll
+- plugins\variantkey-hex.dll
+- plugins\vcf2table.dll
+- plugins\vrfs.dll

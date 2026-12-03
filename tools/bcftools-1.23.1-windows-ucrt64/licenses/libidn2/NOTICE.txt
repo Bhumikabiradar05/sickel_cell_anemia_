@@ -1,0 +1,3 @@
+libidn2 license files were not present in the local MSYS2 license directory.
+Package metadata reports: GPL-2.0-or-later and LGPL-3.0-or-later.
+Upstream source and license information: https://www.gnu.org/software/libidn/#libidn2

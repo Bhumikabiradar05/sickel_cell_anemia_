@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+.streamlit/secrets.toml
+*.log
+
+# Local databases, backups & runtime artifacts (never commit to GitHub)
+*.db
+*.sqlite
+*.sqlite3
+data/clinical_cases.db*
+data/backups/
+reports/*.png
+
+# Large raw genomic reference files & local backups
+data/raw/
+data/cohort/*.csv
+sickle_cell_risk_backup_*/

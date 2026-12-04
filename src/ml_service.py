@@ -88,9 +88,16 @@ def run_xgboost_severity_inference(
     except Exception as exc:  # noqa: BLE001
         shap_result = {"error": str(exc)}
 
+    calibration_method = (
+        getattr(bundle, "calibration_method", None)
+        or (bundle.metadata or {}).get("calibration_method")
+        or getattr(bundle.calibrated_model, "method", None)
+        or ("calibrated" if bundle.calibrated_model is not None else "unknown")
+    )
+
     return {
         "model_type": "tabular_severity_classifier",
-        "model_version": f"{bundle.backend} (calibrated={bundle.calibration_method})",
+        "model_version": f"{bundle.backend} (calibrated={calibration_method})",
         "bundle_path": str(bundle_path),
         "experimental_notice": (
             "Model-based severity-class estimate generated from genetic modifier dosages and haematology "

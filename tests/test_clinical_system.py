@@ -150,6 +150,7 @@ def test_ml_inference_errors_and_real_models(tmp_path: Path) -> None:
             shap_out_path=tmp_path / "shap.png",
         )
         assert out["prediction"]["final_class"] == 2
+        assert "xgboost (calibrated=" in out["model_version"]
         assert "shap" in out and (tmp_path / "shap.png").is_file()
 
     if DEFAULT_CNN_PATH.is_file():
@@ -181,3 +182,29 @@ def test_full_case_to_19_section_pdf(tmp_path: Path) -> None:
     assert pdf.startswith(b"%PDF-")
     rep_id = db.record_report_export(doc, case_id="CASE_PDF", review_status="Draft / Pending Review", pdf_bytes=pdf)
     assert rep_id >= 1
+
+
+def test_xgboost_model_version_fallback_without_calibration_attr(monkeypatch: pytest.MonkeyPatch) -> None:
+    import numpy as np
+    from src import ml_service
+    from src.config import FEATURE_COLUMNS, SEVERITY_LABELS
+    from src.model_types import ModelBundle
+
+    class _DummyCalibrated:
+        def predict_proba(self, X):
+            return np.array([[0.05, 0.05, 0.8, 0.1]])
+
+    bundle = ModelBundle(
+        raw_model=None,
+        calibrated_model=_DummyCalibrated(),
+        feature_columns=FEATURE_COLUMNS,
+        class_labels=dict(SEVERITY_LABELS),
+        backend="xgboost",
+        metadata={},
+    )
+    monkeypatch.setattr(ml_service, "load_bundle", lambda _path: bundle)
+    out = run_xgboost_severity_inference(
+        {"rs334": 2, "rs33930165": 0, "rs1427407": 2, "rs766432": 2, "rs9399137": 1},
+        {"HbF_pct": 21.0, "Hb_gdl": 9.6, "MCV_fl": 96.0, "retic_pct": 5.0},
+    )
+    assert out["model_version"] == "xgboost (calibrated=calibrated)"
